@@ -1,6 +1,6 @@
 {
   "name": "click-magnet-ads",
-  "description": "Run ads people click with Claude ads skills for Google Ads and Meta Ads audits, campaign structure, ad copy, creative, tracking and reporting.",
+  "description": "Run ads people click with Claude ads skills and agents for Google Ads and Meta Ads audits, campaign structure, ad copy, creative, tracking and reporting.",
   "version": "0.1.0",
   "author": {
     "name": "Ali Sheikh",
