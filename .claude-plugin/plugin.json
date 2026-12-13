@@ -1,0 +1,12 @@
+{
+  "name": "click-magnet-ads",
+  "description": "Run ads people click with Claude ads skills for Google Ads and Meta Ads audits, campaign structure, ad copy, creative, tracking and reporting.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "homepage": "https://github.com/threadali/click-magnet-ads-claude-skills",
+  "repository": "https://github.com/threadali/click-magnet-ads-claude-skills",
+  "license": "MIT"
+}
