@@ -1,0 +1,19 @@
+{
+  "skill_name": "campaign-launch-check",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I built a new Google search campaign and want to switch it on today. Budget is set to 500 a day (the plan was 1,500 a month). Location is 'presence or interest' for Canada. Conversion tracking was installed by the developer, I have not tested it. Final URLs go to the home page. Ready to launch?",
+      "expected_output": "Gives the verdict No go, names the budget mismatch and untested tracking as critical, flags location and landing pages, lists fixes in order and gives a dated watch plan.",
+      "assertions": [
+        "Gives exactly one verdict and it is No go or an equivalent stop",
+        "Flags that 500 a day does not match a plan of 1,500 a month",
+        "Treats untested conversion tracking as critical and asks for a real test conversion",
+        "Flags the presence or interest location setting",
+        "Flags sending every ad to the home page",
+        "Provides a watch plan for the first week and does not switch anything on"
+      ],
+      "files": []
+    }
+  ]
+}

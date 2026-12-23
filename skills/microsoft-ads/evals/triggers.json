@@ -1,0 +1,24 @@
+{
+  "skill_name": "microsoft-ads",
+  "should_trigger": [
+    "import my google ads campaigns into bing",
+    "are bing ads worth it",
+    "set up the UET tag",
+    "microsoft ads shows clicks but no conversions",
+    "why is the microsoft audience network spending my budget"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "audit my google ads account",
+      "belongs_to": "google-ads-audit"
+    },
+    {
+      "prompt": "bing webmaster tools shows indexing errors",
+      "belongs_to": "none"
+    },
+    {
+      "prompt": "target job functions with linkedin ads",
+      "belongs_to": "linkedin-ads"
+    }
+  ]
+}

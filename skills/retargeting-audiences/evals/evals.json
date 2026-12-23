@@ -1,0 +1,19 @@
+{
+  "skill_name": "retargeting-audiences",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We get about 4,000 site visitors a month and 60 cart abandoners. I want separate Google retargeting campaigns for cart abandoners (7 days), product viewers and all visitors, plus retarget our customer email list of 30,000 that we bought from a data broker. Budget 2,000 a month for retargeting.",
+      "expected_output": "Sizes each list, says the cart list is too small to serve alone, refuses the purchased list, starts with exclusions, sizes the budget from a frequency sum and says retargeting is reported apart.",
+      "assertions": [
+        "Points out that about 60 cart abandoners a month, fewer inside 7 days, is under the size a list needs to serve",
+        "Recommends merging small lists instead of separate campaigns",
+        "Refuses to use the purchased email list because the people did not consent",
+        "Lists exclusions such as existing customers",
+        "Works out or asks for the numbers to size the budget from list size and frequency and says 2,000 is likely more than the lists can use",
+        "Says retargeting results are reported apart from prospecting"
+      ],
+      "files": []
+    }
+  ]
+}

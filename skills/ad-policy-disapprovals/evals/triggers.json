@@ -1,0 +1,24 @@
+{
+  "skill_name": "ad-policy-disapprovals",
+  "should_trigger": [
+    "why was my google ad disapproved",
+    "facebook rejected my ad, how do I fix it",
+    "my meta ad account got restricted, how do I appeal",
+    "what does eligible limited mean on my ads",
+    "google ads says destination mismatch"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "write facebook ad copy for a weight loss product",
+      "belongs_to": "meta-ad-copy"
+    },
+    {
+      "prompt": "my products are missing GTINs in the feed",
+      "belongs_to": "performance-max-campaigns"
+    },
+    {
+      "prompt": "why are my LSA ads not showing",
+      "belongs_to": "local-services-ads"
+    }
+  ]
+}

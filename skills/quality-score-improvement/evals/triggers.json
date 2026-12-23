@@ -1,0 +1,24 @@
+{
+  "skill_name": "quality-score-improvement",
+  "should_trigger": [
+    "how do I improve my quality score",
+    "why is my quality score 3 out of 10",
+    "expected CTR is below average, what does that mean",
+    "we pay more per click than competitors, how do we lower CPC",
+    "do a quality score audit on this keyword export"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "write new headlines for this ad group",
+      "belongs_to": "responsive-search-ads"
+    },
+    {
+      "prompt": "audit the whole google ads account",
+      "belongs_to": "google-ads-audit"
+    },
+    {
+      "prompt": "is 4 dollars a click affordable for us",
+      "belongs_to": "ads-unit-economics"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "youtube-ads",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We ran a YouTube campaign for two weeks, 800 spent, 21,000 views and only 2 conversions in Google Ads. Search gets us sales at 40 each. YouTube is clearly a waste, right?",
+      "expected_output": "Says last click alone cannot answer that, asks what goal and measure were agreed, separates view and click conversions, asks for brand search and total sales before and during, and proposes a fair test instead of a verdict.",
+      "assertions": [
+        "Does not agree outright that the campaign is a waste on last click conversions alone",
+        "Asks what the goal of the campaign was and which measure was agreed before launch",
+        "Separates conversions after a click from conversions after a view",
+        "Asks for brand searches and total sales during the campaign against the weeks before",
+        "Asks about the video's first five seconds, view rate or audience",
+        "Proposes a defined test with a pass condition and does not promise a result"
+      ],
+      "files": []
+    }
+  ]
+}

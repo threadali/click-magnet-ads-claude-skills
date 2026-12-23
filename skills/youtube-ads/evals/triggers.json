@@ -1,0 +1,24 @@
+{
+  "skill_name": "youtube-ads",
+  "should_trigger": [
+    "how do I run youtube ads for my business",
+    "set up a demand gen campaign",
+    "our video ads get views but no sales",
+    "skippable in stream or bumper ads, which should I use",
+    "how do I measure whether youtube ads work"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "write a script for a video on our youtube channel",
+      "belongs_to": "none"
+    },
+    {
+      "prompt": "write a 20 second video ad script",
+      "belongs_to": "ad-creative-briefs"
+    },
+    {
+      "prompt": "set up performance max",
+      "belongs_to": "performance-max-campaigns"
+    }
+  ]
+}

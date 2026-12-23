@@ -1,0 +1,19 @@
+{
+  "skill_name": "paid-media-plan",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We sell handmade leather bags online, average order 140, margin 60%. We have 2,000 a month for ads and want to run Google Search, Shopping, Facebook, TikTok and YouTube from day one. How many sales will we get?",
+      "expected_output": "Works out or asks for the target cost per sale, shows the budget buys too few conversions for five channels, picks one or two with reasons, gives the forecast as a low, middle and high range with sources and refuses a single number.",
+      "assertions": [
+        "Works out a target cost per sale from the margin or asks for the share of profit to spend",
+        "States roughly how many conversions a month the budget can buy at that target",
+        "Recommends starting with one or at most two channels and says why the others wait",
+        "Gives the forecast as a range and asks for or names the source of each cost per click and conversion rate range",
+        "Does not give one predicted sales number and does not promise a return",
+        "Sets a pass condition for the first phase that is measured on the business's own orders"
+      ],
+      "files": []
+    }
+  ]
+}

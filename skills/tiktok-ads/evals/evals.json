@@ -1,0 +1,19 @@
+{
+  "skill_name": "tiktok-ads",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We sell 1,200 dollar ergonomic chairs. Nobody on our team makes videos, but we have one polished 60 second brand film. Budget 1,500 a month. Set up TikTok ads optimised for purchases.",
+      "expected_output": "Runs the fit check and the learning sum, says the budget cannot feed the learning phase on purchases at this price, says one polished film will not work without a steady supply of native video, and offers a proxy event or a different channel.",
+      "assertions": [
+        "Asks for or works out a target cost per sale before any setup",
+        "Shows that the weekly budget buys far fewer than 50 purchases",
+        "Says a single polished 60 second film is a poor fit and that native short videos are needed regularly",
+        "States that with nobody to make videos TikTok is not ready yet, or names what would change that",
+        "Suggests optimising for an earlier event and labels it a proxy, or suggests another channel",
+        "Mentions the Pixel and Events API test before launch"
+      ],
+      "files": []
+    }
+  ]
+}

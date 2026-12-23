@@ -1,0 +1,19 @@
+{
+  "skill_name": "ads-budget-pacing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "It is the 12th of a 30 day month. Monthly budget 6,000 and we have spent 3,150 so far. The account's cost per lead is 38 against a target of 50. Are we overspending and what should the daily budget be?",
+      "expected_output": "Computes pace with code (131% of even pace, about 158 a day needed), reads it next to the cost per lead, and asks whether the budget can rise before cutting a campaign that is under target.",
+      "assertions": [
+        "States that spend is about 131% of even pace or about 750 ahead of even pace",
+        "Gives a daily spend of about 158 to finish on budget",
+        "Projects month end spend of about 7,875 at the current rate",
+        "Notes that cost per lead is under target and asks whether the monthly budget can rise before recommending a cut",
+        "Presents any budget change as a draft with a way to undo it",
+        "Does not treat pace as proof of good or bad performance"
+      ],
+      "files": []
+    }
+  ]
+}

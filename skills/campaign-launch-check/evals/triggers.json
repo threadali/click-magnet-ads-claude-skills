@@ -1,0 +1,24 @@
+{
+  "skill_name": "campaign-launch-check",
+  "should_trigger": [
+    "check this campaign before I launch it",
+    "give me a pre launch checklist for a google ads campaign",
+    "QA this meta campaign build, here are the settings",
+    "is this campaign ready to go live",
+    "what should I watch in the first week after launching ads"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "audit our google ads account, it has been running for two years",
+      "belongs_to": "google-ads-audit"
+    },
+    {
+      "prompt": "how should I structure the new campaign",
+      "belongs_to": "google-ads-campaign-structure"
+    },
+    {
+      "prompt": "set up conversion tracking for our form",
+      "belongs_to": "conversion-tracking-setup"
+    }
+  ]
+}

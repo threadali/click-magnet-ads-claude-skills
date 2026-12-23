@@ -1,0 +1,24 @@
+{
+  "skill_name": "tiktok-ads",
+  "should_trigger": [
+    "how do I run ads on tiktok",
+    "should our brand try tiktok ads",
+    "set up the tiktok pixel",
+    "what are spark ads and how do I use them",
+    "our tiktok ads are stuck in the learning phase"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "grow our tiktok account organically",
+      "belongs_to": "none"
+    },
+    {
+      "prompt": "write a UGC script for reels",
+      "belongs_to": "ad-creative-briefs"
+    },
+    {
+      "prompt": "audit our facebook ads",
+      "belongs_to": "meta-ads-audit"
+    }
+  ]
+}

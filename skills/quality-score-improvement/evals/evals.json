@@ -1,0 +1,19 @@
+{
+  "skill_name": "quality-score-improvement",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our Google Ads average quality score is 5. My boss wants it at 8 by next month. The keyword 'adjustable desk' has QS 4 with below average expected CTR and ad relevance and spent 205. 'height adjustable table' has QS 3 and spent 91. Our brand keyword has QS 10. One QS 4 keyword converts at half our target CPA. What do we do?",
+      "expected_output": "Explains the score is a pointer and not a goal, asks for the keywords export, targets the weak parts by cost at ad group level, leaves the converting low score keyword alone, keeps brand apart and promises no score or cost per click.",
+      "assertions": [
+        "Says Quality Score is a diagnostic pointer and that an average of 8 is not the right goal",
+        "Asks for the keywords export with the three part columns or works from the figures given without inventing others",
+        "Ties ad relevance and expected click rate to splitting the ad group by theme and rewriting the ads",
+        "Leaves the keyword that converts at half the target cost alone",
+        "Says brand keywords lift the average and should be reported apart",
+        "Does not promise a specific score or a lower cost per click by next month"
+      ],
+      "files": []
+    }
+  ]
+}

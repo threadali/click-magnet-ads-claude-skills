@@ -1,0 +1,19 @@
+{
+  "skill_name": "linkedin-ads",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We sell a 49 a month scheduling app to freelancers. I want to run LinkedIn ads targeting the job title 'Freelancer' with a demo request form. Budget 600 a month. Set it up.",
+      "expected_output": "Runs or asks for the unit sums, says a low priced product is unlikely to carry LinkedIn's costs, asks for close rate and customer value, questions exact title targeting and the demo offer to a cold audience, and suggests where the budget fits better.",
+      "assertions": [
+        "Checks whether the value of a customer can carry LinkedIn's cost per lead before building anything",
+        "Asks for or uses the customer's value over time, margin and lead to customer rate and does not invent them",
+        "Says that a low priced product is a weak fit for LinkedIn and explains why",
+        "Notes that a single exact job title misses people and suggests job function or other attributes",
+        "Questions a demo request as the offer for people who have never heard of the product",
+        "Does not quote a typical cost per click without a source and date"
+      ],
+      "files": []
+    }
+  ]
+}

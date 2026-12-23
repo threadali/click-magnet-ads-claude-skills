@@ -1,0 +1,15 @@
+Search keyword report
+"1 November 2026 - 30 November 2026"
+Keyword,Match type,Campaign,Ad group,Impr.,Clicks,Cost,Conversions,Quality Score,Exp. CTR,Ad relevance,Landing page exp.
+electric standing desk,Phrase match,Search Non Brand,Standing Desks,3410,212,402.80,14,8,Above average,Above average,Average
+standing desk,Phrase match,Search Non Brand,Standing Desks,5120,198,356.40,6,6,Average,Average,Average
+adjustable desk,Phrase match,Search Non Brand,Standing Desks,2890,121,205.70,2,4,Below average,Below average,Average
+height adjustable table,Phrase match,Search Non Brand,Standing Desks,1460,52,91.00,0,3,Below average,Below average,Below average
+l shaped standing desk,Phrase match,Search Non Brand,Standing Desks,640,39,72.15,2,5,Average,Below average,Average
+standing desk frame,Phrase match,Search Non Brand,Frames,910,47,79.90,1,5,Average,Average,Below average
+desk frame only,Exact match,Search Non Brand,Frames,420,21,33.60,1,4,Average,Average,Below average
+diy standing desk frame,Phrase match,Search Non Brand,Frames,380,24,31.20,0,3,Below average,Average,Below average
+example desk co,Exact match,Search Brand,Brand,1210,402,96.50,31,10,Above average,Above average,Above average
+example desk co standing desk,Phrase match,Search Brand,Brand,540,171,44.50,12,9,Above average,Above average,Average
+bamboo standing desk,Phrase match,Search Non Brand,Standing Desks,210,19,36.10,1,--,--,--,--
+Total: Keywords,,,,17190,1306,1449.85,70,,,,

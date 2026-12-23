@@ -1,0 +1,24 @@
+{
+  "skill_name": "ads-budget-pacing",
+  "should_trigger": [
+    "are we on pace to spend the monthly ad budget",
+    "why did google ads spend double my daily budget yesterday",
+    "what daily budget do I need for the rest of the month to hit 6000",
+    "we are overspending on ads this month, what do I change",
+    "should I move budget from pmax to search for the rest of the month"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "what is the most I can afford to pay per lead",
+      "belongs_to": "ads-unit-economics"
+    },
+    {
+      "prompt": "why did CPA rise this week",
+      "belongs_to": "ads-weekly-check"
+    },
+    {
+      "prompt": "split my budget between google and meta for next year",
+      "belongs_to": "paid-media-plan"
+    }
+  ]
+}

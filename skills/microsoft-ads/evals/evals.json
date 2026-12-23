@@ -1,0 +1,19 @@
+{
+  "skill_name": "microsoft-ads",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I imported all 14 of my Google Ads campaigns into Microsoft Ads last week with a daily scheduled import. It has spent 400 and shows zero conversions. Should I pause it?",
+      "expected_output": "Checks tracking first (UET and conversion goals do not arrive working), says the result is unknown rather than bad, lists the import fixes as drafts and warns that the scheduled import will overwrite them.",
+      "assertions": [
+        "Asks whether the UET tag and a conversion goal are set up and tested",
+        "Says zero conversions cannot be judged until tracking is proven",
+        "Flags that budgets and bid targets were copied from Google and need scaling down",
+        "Flags the audience network or search partners as something to review",
+        "Warns that a scheduled import can overwrite changes made in Microsoft Ads",
+        "Questions importing all 14 campaigns instead of only the ones that meet their target"
+      ],
+      "files": []
+    }
+  ]
+}
