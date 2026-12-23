@@ -32,6 +32,29 @@ On Facebook and Instagram nobody asked to see the ad. The first line has to earn
 ## Output format
 The angles offered and the ones chosen. For each chosen angle, a short and a long primary text, two headlines and one description, with character counts. The policy check result per version. The claims the business must confirm. A naming label for each version.
 
+## Worked example
+A made up desk shop supplied two lines from its reviews, "my back stopped aching by week two" and "I thought it would wobble, it does not". Eight angles were offered in one line each and the owner picked two. This is the test set that came back.
+
+| Label | Part | Text | Characters |
+|---|---|---|---|
+| `Problem_LongDay_v1` | Primary text, short | Eight hours in a chair is a long day for any back. Stand for the afternoon instead. | 83 |
+| `Problem_LongDay_v1` | Primary text, long | Eight hours in a chair is a long day for any back. Stand for the afternoon instead. Dual motor desk, sits to stands in 12 seconds. Try it at home for 30 days. | 158 |
+| `Problem_LongDay_v1` | Headline | Stand up at the press of a button | 33 |
+| `Problem_LongDay_v1` | Description | 30 day home trial | 17 |
+| `Objection_Wobble_v1` | Primary text, short | "I thought it would wobble. It does not." That is the line we hear most from buyers. | 84 |
+| `Objection_Wobble_v1` | Primary text, long | "I thought it would wobble. It does not." That is the line we hear most from buyers. Dual motor frame, holds 120 kg, 10 year frame warranty. | 140 |
+| `Objection_Wobble_v1` | Headline | The standing desk that stays still | 34 |
+| `Objection_Wobble_v1` | Description | 10 year frame warranty | 22 |
+
+What the policy check caught. The first draft of the problem angle opened with "Back aching by 3pm?". That line tells the reader the ad knows something about their health, which Meta's rule on personal attributes does not allow. It was rewritten to describe the day and not the reader. The claims the owner has to confirm before anything runs are the 12 seconds, the 120 kg, the 10 year warranty, the 30 day trial and that the wobble line is a real review.
+
+## Check before you send
+- Angles were offered first, and only the chosen ones were written.
+- Each version differs from the others by angle, and its label names the angle.
+- The hook of each primary text fits in about the first 125 characters, and counts are shown.
+- Every version passed the policy check, with any rewrite explained.
+- Every number, quote and result is listed for the business to confirm.
+
 ## Rules that matter
 - Versions differ by angle, not by swapping one adjective. Five rewordings of one idea are one ad.
 - Every number, quote and result comes from the business. No invented testimonial, review or statistic, ever.

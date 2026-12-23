@@ -41,6 +41,26 @@ A click is a promise the page has to keep. When the ad says one thing and the pa
 ## Output format
 The path in three lines. The 15 point table with pass, fail or not checked and the evidence. The biggest leak. The rewritten top section next to the current one. What could not be checked without a browser. How the change will be measured.
 
+## Worked example
+A made up desk shop gets clicks from search and few sales. The path was the search "electric standing desk", the ad headline "Electric Standing Desks From $349" and the home page as the landing page. Points 1, 2 and 4 failed, and the biggest leak is at the very top, where the page does not repeat the promise.
+
+| Part of the page | What it is now | Draft |
+|---|---|---|
+| Landing page | The home page | The electric desks category page |
+| Headline | Furniture for the way you work | Electric standing desks from $349 |
+| Supporting line | Shop our full range of office furniture | Dual motor, sits to stands in 12 seconds, free delivery in 3 days |
+| Button | Browse the range | Choose your desk |
+| Proof beside the button | None | The review rating and count, to be supplied by the shop |
+
+Points 13 and 11 were marked not checked, because no browser tool was connected to time the page on a phone or send the form. The change is measured by the conversion rate of ad clicks to this page over the next four weeks against the four weeks before, with the old page kept so it can be put back.
+
+## Check before you send
+- All 15 points have a mark with evidence, and anything that needed a browser is marked not checked.
+- The biggest leak is named, and it is the earliest failed point on the visitor's path.
+- The rewrite covers only the top of the page and sits beside the current text.
+- No review, number or guarantee was made up for the rewrite.
+- The answer says how the change will be measured and how to put the old version back.
+
 ## Rules that matter
 - The home page is rarely the right landing page. Say so, and name the better page or the page that needs building.
 - No invented review, number or guarantee goes into a rewrite. Proof is asked for.

@@ -33,6 +33,31 @@ Paid search keywords are chosen for a different reason than SEO keywords. Every 
 ## Output format
 A table with theme, keywords, tier, match type, landing page and data source. A short list of themes that need a landing page first. The negative list with the reason for each entry. The competitor and brand decisions with their trade offs. The searches handed to SEO.
 
+## Worked example
+Part of the keyword table for a made up desk shop with two category pages and no keyword tool connected.
+
+| Theme | Keywords | Tier | Match type | Landing page | Data source |
+|---|---|---|---|---|---|
+| Electric desks | electric standing desk, buy electric standing desk, electric sit stand desk | 1 | Exact and phrase | /desks/electric | Product names on the site. Volume not checked |
+| L shaped desks | l shaped standing desk, corner standing desk | 1 | Exact and phrase | Needs a page | Search terms export, 2 conversions in November |
+| Choosing | best standing desk, best standing desk under 500 | 2 | Phrase | /desks/electric | Search terms export, 2 conversions at 48.45 each |
+| Learning | are standing desks good for you, standing desk benefits | 4 | None | Left to SEO | Customer questions in reviews |
+
+| Negative | Reason | Source |
+|---|---|---|
+| converter | A different product the shop does not sell | Search terms export, 239.80 with no sale |
+| used | The shop sells new desks only | Search terms export, 93.60 with no sale |
+| jobs | Not a buyer | Confirmed by the owner. A starter entry |
+
+The L shaped theme converts and has no page of its own, so the table flags it as needing a page and does not point it at the home page. No volume is given anywhere, because no tool was connected.
+
+## Check before you send
+- Every keyword has a tier, a match type, a landing page and a data source.
+- Every volume or cost figure names its tool and date, or reads not checked.
+- A theme with no fitting page is flagged.
+- Each negative has a reason and a source.
+- The brand and competitor decisions are shown as choices with their trade offs.
+
 ## Rules that matter
 - Volume and cost figures come from a named tool on a named date, or they are marked not checked.
 - A keyword list is a draft until the person confirms it. Nothing is uploaded.

@@ -23,6 +23,16 @@ A settings and structure walk through of one Google Ads account. It finds what i
 ## Output format
 A two line conclusion. Two numbers kept apart, which are checks passed out of checks with evidence, and checks with evidence out of all checks. If fewer than six in ten checks had evidence, give no health figure at all. Then the top five fixes as drafts, the full check table, and the exports that would close the gaps.
 
+## Worked example
+A full report for a made up desk shop is in `references/example-report.md`. It shows the two figures kept apart (36 of 44 checks had evidence, 25 of those 36 passed), the top five fixes as drafts with the spend each one touches, and the list of exports that would close the gaps. Its first fix is a double counted purchase, which is placed above larger looking problems because the other fixes are judged on conversion data.
+
+## Check before you send
+- Tracking was looked at first and its state is in the conclusion.
+- Every Fail has the spend it touches beside it, taken from an export.
+- The two coverage figures are separate, and no health figure is given under six in ten.
+- Each of the top five fixes has what it is now, the change, the effect to expect and how to undo it.
+- No negative keyword appears without a search terms export behind it.
+
 ## Rules that matter
 - Not checked is never Fail.
 - Search terms are a sample. Google hides searches made by too few people, so state the share of clicks that had a visible term.

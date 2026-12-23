@@ -21,6 +21,38 @@ One question gets answered here. Is this account safe to put more money into? Mo
 ## Output format
 The frame as a short table with missing items named. The verdict. A table with check, mark, evidence and what to do. The list of exports still needed. A dated note on when to rerun.
 
+## Worked example
+A made up desk shop wants to double its Google Ads budget because the account shows a ROAS of 6.2. The frame came first.
+
+| Frame item | Value |
+|---|---|
+| In scope | One Google Ads account, 1 to 30 November 2026 |
+| Goal | Decide on raising the budget from 3,000 to 6,000 a month |
+| Attribution setting | Data driven, 30 day click, seen in the conversion actions export |
+| Most the shop can pay for a sale | 126.90, from its own margin through `ads-unit-economics` |
+| Truth set | The store's paid orders for the same dates |
+| Missing | Change history |
+
+The rows that decided it.
+
+| Check | Mark | Evidence |
+|---|---|---|
+| T1 | Fail | Google Ads reported 96 purchases. The store took 82 paid orders from every source |
+| T2 | Fail | Two primary purchase actions, a Google tag and an imported analytics purchase, both count the same order |
+| T3 | Pass | Both actions are purchases |
+| P1 | Pass | 126.90, worked out from the owner's margin |
+| P2 | Not checked | Cost per sale on the store's records cannot be worked out until the double count is gone |
+| C3 | Not checked | No change history export was supplied |
+
+**Verdict. Stop new spend.** A critical check, T2, is a proven Fail. The 6.2 is counted on purchases that were recorded twice, so the true figure is unknown and could be near half of it. Remove the double count through `conversion-tracking-audit`, let 30 days of clean data build up, then run this audit again. The budget stays where it is until then. The other 14 checks are in the full table, and the change history export would settle C3.
+
+## Check before you send
+- The frame is written out and every missing item is named.
+- All 20 checks have a mark, and no check without evidence is marked Fail.
+- There is exactly one verdict and it follows the verdict table.
+- Every Not checked row names the export that would settle it.
+- There is no score out of 100 and no promise of a return.
+
 ## Rules that matter
 - This skill judges and changes nothing. It never enables a campaign, changes a bid, uploads an audience or raises a budget.
 - High reported ROAS can mean underspending, brand demand or double counting. Say which it could be and what would tell them apart.

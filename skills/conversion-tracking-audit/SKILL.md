@@ -31,6 +31,32 @@ Platforms never agree with each other or with the till, and they are not suppose
 ## Output format
 The side by side numbers with dates, time zone and attribution settings. The conversion inventory. Findings by direction with their label. The test trace. The fix list as drafts in order. What is still not checked and the access that would settle it. A clear line on when budget decisions can resume.
 
+## Worked example
+A made up desk shop says Google Ads reports more sales than it has. The side by side came first.
+
+| Source, 1 to 30 November 2026, London time | Purchases | How it counts |
+|---|---|---|
+| Google Ads | 96 | Data driven, 30 day click |
+| Meta Ads | 48 | 7 day click and 1 day view |
+| Analytics, every channel | 79 | By session, on the order confirmation page |
+| The store, paid orders, every channel | 82 | By order date |
+
+| Finding | Direction | How it was learned |
+|---|---|---|
+| Google Ads alone reports more purchases than the store took from every source | Platform above records | Seen in the account |
+| Two primary purchase actions exist, a Google tag and an imported analytics purchase | Platform above records | Seen in the account |
+| One test order produced two conversions in Google Ads the next day | Platform above records | Seen in a test |
+| The Meta count may include people who only saw an ad | Normal gap | Inferred from the 1 day view setting |
+
+The fix is a draft. Set the imported purchase action to secondary, which will make bidding relearn for a week or two. Budget decisions resume when a second test order is counted once and a full week shows Google Ads below the store's total. The two ad platform numbers are never added together. Their sum of 144 would be far above the 82 orders that exist.
+
+## Check before you send
+- The side by side uses the same dates and time zone, with each platform's attribution setting beside its number.
+- The answer says at the top that budgets and bids are frozen until the fault is proven.
+- Every finding is labelled seen in the account, seen in a test, reported or inferred.
+- One conversion was traced end to end, or the answer says plainly that it could not be.
+- Platform conversions are never added into one total.
+
 ## Rules that matter
 - Never add conversions from two platforms into one total. Show them side by side and offer a blended view from the business's own records.
 - A number that cannot be traced is not checked. It is never rounded into agreement.

@@ -33,6 +33,25 @@ Ad platforms steer spend toward whatever they are told is a conversion. Tell the
 ## Output format
 The conversion map. The plan per platform with settings. Step by step install notes for the site's own tools. The test plan and its results, each marked as seen in a test, seen in the account, reported by the person or not checked. The tracking sheet. The open items.
 
+## Worked example
+The tracking sheet for a made up desk shop on a hosted store platform, after the test.
+
+| Conversion | Trigger | Tag | Platform action | Value | Used for bidding | Tested |
+|---|---|---|---|---|---|---|
+| Purchase | Order confirmation with an order ID | Google tag through the store's own integration | Google Ads purchase, count every | Order total and currency | Primary | 2 December 2026. Test order seen in the tag preview, in the store, and in Google Ads the next morning |
+| Purchase | The same order with one event ID | Pixel and Conversions API through the store's integration | Meta Purchase | Order total and currency | Primary | 2 December 2026. One event in the test events view, shown as received from browser and server and counted once |
+| Add to cart | An add to cart that succeeds | The same integrations | Google Ads add to cart and Meta AddToCart | None | Secondary | Seen in the tag preview only |
+| Phone call | A call from the site of 60 seconds or more | Call tracking number | Google Ads calls from website | None | Secondary | Not checked. No test call was made |
+
+The sheet says what is proven and what is not. The purchase rows were seen in a test, the add to cart row was seen only in the preview, and the phone call row is open. The answer lists that open item at the end with who will make the test call.
+
+## Check before you send
+- Every real outcome has one row and one primary action per platform, never two.
+- Each row fires on success and not on a click or a page view.
+- Each row is marked as seen in a test, seen in the account, reported by the person or not checked.
+- The test used made up details, and no customer data is in the answer.
+- Consent handling is stated for the countries the site serves.
+
 ## Rules that matter
 - A conversion fires on success, never on a button click or a form view.
 - One outcome is counted once per platform. Two tags for the same outcome is the most common fault.

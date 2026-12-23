@@ -24,6 +24,16 @@ A report exists so someone can decide something. Most ads reports bury the answe
 ## Output format
 A summary paragraph. A results table against target with this month, last month and the change. A platform table with separate rows and attribution notes. What moved and why. What was done and learned. Next month's plan. Decisions needed with a recommended answer each. A short data notes section with sources, dates and anything missing.
 
+## Worked example
+A complete report for a made up desk shop is in `references/example-report.md`. It opens with the answer (71 orders at 76.06 each against a target of 126.90), shows Google and Meta in separate rows with how each one counts, explains that the 91 purchases the platforms report between them cannot be added because the store recorded 71, labels each cause as a fact or a best reading, and ends with two decisions that each carry a recommended answer.
+
+## Check before you send
+- The first paragraph says whether the target was met, by how much and why.
+- The headline numbers come from the business's own records, with the platform numbers in separate rows.
+- No total was made by adding two platforms.
+- Every cause is labelled as a fact or a best reading.
+- The report ends with decisions, each with a recommended answer and what it changes.
+
 ## Rules that matter
 - Plain words. Any term a business owner would not use gets one short explanation or is left out.
 - A missing number is written as missing. It is never estimated to fill a table.

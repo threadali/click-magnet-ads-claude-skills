@@ -38,6 +38,28 @@ Meta's delivery system finds buyers from the conversions it is fed and the creat
 ## Output format
 The brief in five lines. The learning sum that shows how many ad sets the budget supports. A structure table with campaign, objective, optimisation event, budget, audience and number of ads. The creative supply plan. The budget and edit rules. The naming pattern. Every figure labelled as given by the person, measured or assumed.
 
+## Worked example
+A made up desk shop has 6,000 a month for Meta and a target cost per purchase of 30. The learning sum comes first.
+
+| Step | Sum | Result |
+|---|---|---|
+| Weekly budget | 6,000 x 12 / 52 | About 1,385 |
+| Purchases a week at the target | 1,385 / 30 | About 46 |
+| Ad sets the budget can teach | 46 / 50 | 0.9, so one |
+
+| Campaign | Objective | Optimisation event | Daily budget | Audience | Ads |
+|---|---|---|---|---|---|
+| `META_Sales_Prospecting_Broad_UK_Ongoing` | Sales | Purchase | 197 | One broad ad set, United Kingdom, adults, existing customers excluded | Five, across video, still image and carousel, each for a different buyer |
+
+There is no separate testing campaign and no retargeting campaign in this plan. The budget teaches one ad set, so new concepts are added to it two at a time, and warm visitors are left inside the broad audience. A second ad set is added only when weekly purchases pass 100.
+
+## Check before you send
+- The learning sum is shown and the number of ad sets fits inside it.
+- The optimisation event is the deepest one that happens often enough, and the reason is given.
+- Prospecting and retargeting results are planned to be reported apart.
+- The creative supply plan says how many new concepts arrive each month.
+- Every campaign, ad set and ad name follows the one pattern.
+
 ## Rules that matter
 - Tracking comes first. The Pixel and Conversions API are tested with a real event through `conversion-tracking-setup` before launch.
 - A rebuild of a live account is staged. Working ad sets keep running until the new ones prove themselves, and nothing is deleted.

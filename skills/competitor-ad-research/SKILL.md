@@ -36,6 +36,31 @@ The big ad platforms publish the ads running on them. Reading those libraries sh
 ## Output format
 The scope with date, country and platforms checked. One fact table per competitor. The patterns and the gaps. The test ideas with the pattern each one answers. A list of what was not checked and why.
 
+## Worked example
+The layout of one fact table. The rival and every entry are made up to show the shape. A real report holds only what was seen in the library on the day of the check.
+
+| Fact | Example Rival Co |
+|---|---|
+| Checked | 2 December 2026, United Kingdom, Meta Ad Library |
+| Active ads seen | 14 |
+| Split | 9 video, 4 still image, 1 carousel |
+| Longest running | A 20 second assembly video, started 3 August 2026 |
+| Angles in use | Demonstration in 8 ads, offer in 4, customer proof in 2. None on the problem and none on an objection |
+| Offers and prices shown | "Free delivery" and "From 329" |
+| Opening lines | "Built in 15 minutes" on the longest running video |
+| Who appears | Hands only. No customer and no member of staff |
+| Landing pages | Every ad goes to the category page, which leads with price |
+| Unknown | Spend, reach and results. The library does not publish them for this country |
+
+The gap this table shows. Every ad from the rival shows the product and the price, and none speaks about the buyer's day or answers the doubt about wobble that fills the shop's own reviews. Two tests follow from that, a problem angle and an objection angle, and both go to `ad-creative-briefs`. The report says plainly that the long running assembly video suggests demonstration works for the rival and proves nothing about spend or sales.
+
+## Check before you send
+- Every fact has the date, country and library it was seen in.
+- Nothing is described that was not opened or supplied as a screenshot.
+- Spend, reach and results are marked unknown unless the library published them.
+- Each test idea is tied to a pattern or a gap in the tables.
+- The report says to adapt angles and never to copy an ad.
+
 ## Rules that matter
 - Adapt angles. Never copy an ad, an image, a script or a brand's words. Say this in every report.
 - A long running ad suggests it works for them. It is not proof, and it may not work for a different offer.

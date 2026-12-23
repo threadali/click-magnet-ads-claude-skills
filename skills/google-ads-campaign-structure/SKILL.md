@@ -42,6 +42,30 @@ A structure has one job, which is to get enough conversions into each campaign f
 ## Output format
 The brief in five lines. The conversion budget sum. A structure table with campaign, daily budget, bid strategy, ad groups, match types and landing page. The negative list plan. The naming pattern. A launch order with what gets added only after the first campaigns prove themselves. Every figure labelled as given by the person, measured or assumed.
 
+## Worked example
+A made up desk shop has 3,000 a month and a target cost per sale of 126.90 from `ads-unit-economics`. The conversion budget sum is 3,000 divided by 126.90, which is about 24 sales a month. That feeds one non brand campaign, not three.
+
+| Campaign | Daily budget | Bid strategy | Ad groups | Match types | Landing page |
+|---|---|---|---|---|---|
+| `GOOG_Search_Brand_UK_Ongoing` | 10 | Maximise clicks with a bid limit | Brand | Exact and phrase | Home page |
+| `GOOG_Search_NonBrand-StandingDesks_UK_Ongoing` | 90 | Maximise conversions, no target yet | Electric-Desks, Dual-Motor-Desks, L-Shaped-Desks | Exact and phrase | One category page for each ad group |
+
+| Launch order | What goes live | Added only when |
+|---|---|---|
+| 1 | Both campaigns above, after one test order is seen in Google Ads | |
+| 2 | A target cost on the non brand campaign, set near what it achieved | It has four weeks of real data |
+| 3 | One broad match test beside the phrase keywords | It reaches 30 sales a month |
+| 4 | Performance Max for the full catalogue | The account holds 30 to 50 sales a month for two months and the feed is clean |
+
+Every figure in the plan is labelled. The 3,000 and the margin were given by the owner, the 126.90 was worked out, and the 30 a month floor is a working rule.
+
+## Check before you send
+- The conversion budget sum is shown, and the number of campaigns fits inside it.
+- Brand has its own campaign.
+- Every ad group has one theme and one landing page that exists, or the missing page is flagged.
+- The bid strategy for each campaign matches the conversions it gets today, not the ones hoped for.
+- Every campaign and ad group name follows the one pattern.
+
 ## Rules that matter
 - Tracking is tested with a real conversion before anything goes live.
 - A rebuild of a live account is staged. Old campaigns are paused, never deleted, and the plan says how to switch back.

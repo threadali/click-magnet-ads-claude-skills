@@ -36,6 +36,33 @@ When the platform picks the audience, the creative does the targeting. An ad tha
 ## Output format
 The options offered and the ones chosen. Per chosen concept, a brief with concept name, buyer and moment, angle, the single message, proof and its source, format and size, hook, script or layout, what must appear, what must not, and the two planned variations. A production list by effort.
 
+## Worked example
+One of the briefs written for a made up desk shop after the owner picked three of eight concepts.
+
+| Field | Brief |
+|---|---|
+| Concept name | `Video_LongDayHook_v1` |
+| Buyer and moment | A home worker in mid afternoon, shifting in the chair and checking the clock |
+| Angle | Problem |
+| The single message | Standing for part of the day is one button away |
+| Proof and its source | Rated 4.8 by 2,100 buyers, from the shop's review page. The owner confirms it before filming |
+| Format and size | Vertical video, `9:16`, 20 seconds, captions on, filmed on a phone |
+| Hook, first three seconds | Seen. A person at a desk rolls their shoulders as the clock shows 3pm. Said. "Three o'clock. Eight hours in a chair is a long day for any back." |
+| Beats | Seconds 3 to 8, one press and the desk rises, filmed from the side in real time. Seconds 8 to 14, the same person working on their feet. Seconds 14 to 18, the rating and the 30 day home trial on screen |
+| Closing ask | "Try it at home for 30 days." The button reads Shop now |
+| Must appear | The desk rising in real time and the terms of the trial |
+| Must not appear | Any claim that the desk treats, cures or prevents pain |
+| Two planned variations | The same body with a second hook that opens on the desk rising. The same message as a still image with the rating as the headline |
+
+The other two briefs changed the buyer and the format as well as the angle, so the three are concepts and not rewordings.
+
+## Check before you send
+- Concepts were offered as one line options first, and full briefs exist only for the chosen ones.
+- Any two concepts differ in at least two of buyer, angle, proof and format.
+- Each video brief scripts the first three seconds word for word.
+- Every proof point names its source, and anything generated is labelled as generated.
+- Each brief names two planned variations.
+
 ## Rules that matter
 - Real customers, real results, real reviews. No invented testimonial, no actor presented as a customer, no result the business cannot show.
 - Other brands' ads are studied for patterns through `competitor-ad-research` and never copied.

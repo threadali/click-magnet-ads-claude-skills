@@ -34,6 +34,27 @@ Check in this order. Verification expired, billing or budget, hours, a suspended
 ## Output format
 Status and eligibility. Findings with evidence. Fixes in priority order with an owner for each. The bid sum with the business's own numbers. A daily lead routine of answer, record the outcome, rate the lead. A 30 day measurement plan. The facts to read again on Google's pages.
 
+## Worked example
+A made up plumbing firm earns about 400 of profit on a job, books 30% of its leads and will spend 40% of that profit to win a job. The bid sum gives 48 a lead. After 30 days the report read like this.
+
+| Measure | Value | Where it came from |
+|---|---|---|
+| Leads charged | 31 | Local Services Ads lead list |
+| Spend | 1,240.00 | Invoice |
+| Credits | 96.00 | Two leads credited by Google after the charge |
+| Booked jobs | 9 | The firm's own job book, repeat callers counted once |
+| Cost per booked job | 127.11 | 1,240 minus 96, divided by 9 |
+| Most the firm can pay for a job | 160.00 | 400 x 0.40 |
+
+Cost per booked job is under the limit, so the bid stays. The report then lists what to fix next, which was four missed calls on Saturdays, and names the facts to read again on Google's pages before any change to the bid.
+
+## Check before you send
+- Eligibility, status and who answers leads are stated at the top.
+- Every fact about badges, ranking or credits is marked as read on Google's pages with the date, or marked to confirm.
+- The bid comes from the business's own job value, close rate and profit share.
+- Results are given as cost per booked job, with credits taken off and repeat callers counted once.
+- No lead details appear in the answer.
+
 ## Rules that matter
 - Never suggest a fake address, a borrowed licence, a fake review or hiding that jobs are subcontracted.
 - Never promise a position, a number of leads or a credit.
