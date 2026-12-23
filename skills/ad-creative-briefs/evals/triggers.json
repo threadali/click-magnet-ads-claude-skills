@@ -1,0 +1,24 @@
+{
+  "skill_name": "ad-creative-briefs",
+  "should_trigger": [
+    "give me ad creative ideas for our skincare brand",
+    "write a creative brief for our designer for static ads",
+    "write a UGC video ad script for tiktok and reels",
+    "what new creative should we make next for meta",
+    "give me hooks for a video ad about a standing desk"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "write the primary text and headline for this facebook ad",
+      "belongs_to": "meta-ad-copy"
+    },
+    {
+      "prompt": "which ad is winning in this test",
+      "belongs_to": "ad-creative-testing"
+    },
+    {
+      "prompt": "what ads are our competitors running",
+      "belongs_to": "competitor-ad-research"
+    }
+  ]
+}

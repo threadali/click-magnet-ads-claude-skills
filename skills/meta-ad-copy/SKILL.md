@@ -1,6 +1,6 @@
 ---
 name: meta-ad-copy
-description: Write Facebook and Instagram ad copy as primary text, headline and description, in several distinct angles with short and long versions, built from real customer language and checked against Meta's ad rules. Use when asked to write Facebook ad copy, Instagram ad captions, Meta ads primary text, ad headlines for Facebook, copy variations to test, a hook for a social ad, to rewrite an ad that gets no clicks, or to fix ad copy that Meta rejected.
+description: Write Facebook and Instagram ad copy as primary text, headline and description, in several distinct angles with short and long versions, built from real customer language and checked against Meta's ad rules. Use when asked to write Facebook ad copy, Instagram ad captions, Meta ads primary text, ad headlines for Facebook, copy variations to test, a hook for a social ad, to rewrite an ad that gets no clicks, or to write copy that stays inside Meta's ad rules. For an ad that was already rejected use ad-policy-disapprovals.
 metadata:
   version: 1.0.0
 ---

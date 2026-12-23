@@ -1,0 +1,24 @@
+{
+  "skill_name": "ad-landing-page-check",
+  "should_trigger": [
+    "our ads get clicks but no conversions, check the landing page",
+    "review this landing page for our google ads campaign",
+    "does this page match the ad",
+    "should I send ad traffic to my home page or a dedicated landing page",
+    "why is the conversion rate on our ad landing page so low"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "our quality score is 3, how do we improve it",
+      "belongs_to": "quality-score-improvement"
+    },
+    {
+      "prompt": "set up conversion tracking on the thank you page",
+      "belongs_to": "conversion-tracking-setup"
+    },
+    {
+      "prompt": "is this campaign ready to go live",
+      "belongs_to": "campaign-launch-check"
+    }
+  ]
+}

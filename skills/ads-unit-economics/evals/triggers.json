@@ -1,0 +1,24 @@
+{
+  "skill_name": "ads-unit-economics",
+  "should_trigger": [
+    "what roas do I need to break even with a 40% margin",
+    "is a 6 dollar cost per click too high for us",
+    "what is the most I can pay for a lead if 1 in 5 become customers",
+    "are google ads even worth it for a product that sells for 30 dollars",
+    "work out my target CPA from my margin"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "should I use google ads or facebook ads for my new shop",
+      "belongs_to": "paid-media-plan"
+    },
+    {
+      "prompt": "are we going to overspend the ad budget this month",
+      "belongs_to": "ads-budget-pacing"
+    },
+    {
+      "prompt": "write the monthly ads report",
+      "belongs_to": "ads-reporting"
+    }
+  ]
+}

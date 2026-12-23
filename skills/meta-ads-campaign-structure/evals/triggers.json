@@ -1,0 +1,24 @@
+{
+  "skill_name": "meta-ads-campaign-structure",
+  "should_trigger": [
+    "how should I structure my facebook ads account",
+    "how many campaigns and ad sets should I run on meta with 100 a day",
+    "should I use advantage+ or manual targeting",
+    "campaign budget or ad set budgets for facebook ads",
+    "how do I scale facebook ads without breaking them"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "audit our facebook ads account",
+      "belongs_to": "meta-ads-audit"
+    },
+    {
+      "prompt": "set up retargeting for cart abandoners on facebook",
+      "belongs_to": "retargeting-audiences"
+    },
+    {
+      "prompt": "how long should I run an ad before killing it",
+      "belongs_to": "ad-creative-testing"
+    }
+  ]
+}

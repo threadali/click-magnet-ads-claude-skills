@@ -1,0 +1,24 @@
+{
+  "skill_name": "ad-account-audit",
+  "should_trigger": [
+    "can we double our google ads budget next month or is that risky",
+    "is the 6x roas in our meta account real",
+    "we just took over this ad account from another agency, is it safe to put more money in",
+    "is our agency doing a good job with our ads or wasting our money",
+    "should we scale ad spend before black friday"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "walk through every setting in our google ads account and tell me what is set wrong",
+      "belongs_to": "google-ads-audit"
+    },
+    {
+      "prompt": "google ads shows 96 purchases but the store only has 82 orders",
+      "belongs_to": "conversion-tracking-audit"
+    },
+    {
+      "prompt": "what roas do I need to break even at a 40% margin",
+      "belongs_to": "ads-unit-economics"
+    }
+  ]
+}

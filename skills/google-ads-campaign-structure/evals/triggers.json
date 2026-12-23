@@ -1,0 +1,24 @@
+{
+  "skill_name": "google-ads-campaign-structure",
+  "should_trigger": [
+    "how should I structure a new google ads account for a plumbing company",
+    "how many campaigns and ad groups should I have",
+    "should I use broad match or exact match",
+    "which bid strategy should I pick for a brand new search campaign",
+    "restructure this messy google ads account"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "give me keywords to bid on for standing desks",
+      "belongs_to": "ppc-keyword-research"
+    },
+    {
+      "prompt": "set up performance max for my shopify store",
+      "belongs_to": "performance-max-campaigns"
+    },
+    {
+      "prompt": "is my new campaign ready to go live",
+      "belongs_to": "campaign-launch-check"
+    }
+  ]
+}

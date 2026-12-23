@@ -1,6 +1,6 @@
 ---
 name: ad-landing-page-check
-description: Check that the landing page keeps the promise of the ad and the search that led to it, with a 15 point review of message match, offer, proof, the form or checkout, phone use and tracking, plus a rewrite of the top of the page. Use when asked why ads get clicks but no conversions, why the landing page conversion rate is low, to review a landing page for Google Ads or Facebook ads, to check message match, to fix a low quality score or landing page experience rating, or whether to send ad traffic to the home page.
+description: Check that the landing page keeps the promise of the ad and the search that led to it, with a 15 point review of message match, offer, proof, the form or checkout, phone use and tracking, plus a rewrite of the top of the page. Use when asked why ads get clicks but no conversions, why the landing page conversion rate is low, to review a landing page for Google Ads or Facebook ads, to check message match, or whether to send ad traffic to the home page or a dedicated landing page.
 metadata:
   version: 1.0.0
 ---

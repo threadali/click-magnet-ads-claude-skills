@@ -11,6 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+SECTIONS = ("The method", "Output format", "Check before you send", "Rules that matter")
 errors = []
 
 
@@ -94,9 +95,22 @@ def check_skills():
             fail(f"skills/{folder.name}: description is over 1024 characters")
         if "Use when" not in desc:
             fail(f"skills/{folder.name}: description does not say when to use the skill")
-        for ref in re.findall(r"`(references/[^`]+)`", body):
+        for ref in re.findall(r"`((?:references|assets|scripts)/[^`\s]+)`", body):
             if not (folder / ref).exists():
                 fail(f"skills/{folder.name}: missing file {ref}")
+        for ref in re.findall(r"python (scripts/[\w.-]+\.py)", body):
+            if not (folder / ref).exists():
+                fail(f"skills/{folder.name}: missing script {ref}")
+        for section in SECTIONS:
+            if f"\n## {section}" not in body:
+                fail(f"skills/{folder.name}: no section called {section}")
+        for script in sorted(folder.glob("scripts/*.py")):
+            try:
+                compile(read(script), str(script), "exec")
+            except SyntaxError as exc:
+                fail(f"skills/{folder.name}: {script.name} does not compile ({exc.msg}, line {exc.lineno})")
+            if f"scripts/{script.name}" not in body:
+                fail(f"skills/{folder.name}: {script.name} is never mentioned in SKILL.md")
         names.append(folder.name)
     return names
 
@@ -216,6 +230,31 @@ def check_evals(skills):
             fail(f"skills/{name}/evals/evals.json: no cases")
 
 
+def check_triggers(skills):
+    """Every skill has five phrases that should load it and three that should not."""
+    for name in skills:
+        path = ROOT / "skills" / name / "evals" / "triggers.json"
+        if not path.exists():
+            fail(f"skills/{name}: no evals/triggers.json")
+            continue
+        try:
+            data = json.loads(read(path))
+        except ValueError as exc:
+            fail(f"skills/{name}/evals/triggers.json: not valid JSON ({exc})")
+            continue
+        if data.get("skill_name") != name:
+            fail(f"skills/{name}/evals/triggers.json: skill_name does not match the folder")
+        if len(data.get("should_trigger", [])) < 5:
+            fail(f"skills/{name}/evals/triggers.json: fewer than five phrases that should trigger")
+        outside = data.get("should_not_trigger", [])
+        if len(outside) < 3:
+            fail(f"skills/{name}/evals/triggers.json: fewer than three phrases that should not trigger")
+        for item in outside:
+            owner = item.get("belongs_to")
+            if owner != "none" and owner not in skills or owner == name:
+                fail(f"skills/{name}/evals/triggers.json: belongs_to {owner!r} is not another skill here or none")
+
+
 def check_cross_references(skills, agents):
     """A skill or agent named in backticks inside another skill or agent must exist."""
     known = set(skills) | set(agents)
@@ -223,7 +262,7 @@ def check_cross_references(skills, agents):
     for path in files:
         _, body = frontmatter(path)
         for line in body.splitlines():
-            if not re.search(r"Skills you use|[Hh]and |[Rr]un `|written with|with `|from `|to `|see `", line):
+            if not re.search(r"Skills you use|[Hh]and |[Rr]un `|written with|with `|from `|to `|see `|through `|use `", line):
                 continue
             for ref in re.findall(r"`([a-z0-9]+(?:-[a-z0-9]+)+)`", line):
                 if ref not in known and not ref.startswith(("max-", "data-", "user-", "x-")):
@@ -255,6 +294,7 @@ def main():
     check_copy()
     check_private()
     check_evals(skills)
+    check_triggers(skills)
     check_cross_references(skills, agents)
     check_readme(plugins, skills, agents)
     print(f"plugins in marketplace {len(plugins)}, skills {len(skills)}, agents {len(agents)}")

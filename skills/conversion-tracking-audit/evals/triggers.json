@@ -1,0 +1,24 @@
+{
+  "skill_name": "conversion-tracking-audit",
+  "should_trigger": [
+    "why do google ads conversions not match our CRM",
+    "facebook reports more sales than shopify shows",
+    "our conversions dropped to zero overnight",
+    "is the pixel firing correctly, I think purchases are double counted",
+    "audit our conversion tracking before we trust the ROAS"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "set up the meta pixel on a new site",
+      "belongs_to": "conversion-tracking-setup"
+    },
+    {
+      "prompt": "is our 6x ROAS good enough to scale",
+      "belongs_to": "ad-account-audit"
+    },
+    {
+      "prompt": "what changed in the account this week",
+      "belongs_to": "ads-weekly-check"
+    }
+  ]
+}

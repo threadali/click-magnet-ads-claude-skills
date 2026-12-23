@@ -1,0 +1,24 @@
+{
+  "skill_name": "local-services-ads",
+  "should_trigger": [
+    "how do I get the google verified badge for my plumbing business",
+    "set up local services ads for a law firm",
+    "my LSA ads are not showing",
+    "we keep getting spam leads from LSA, can we dispute them",
+    "are local services ads better than regular google ads for a cleaning company"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "set up a google search campaign for a plumber",
+      "belongs_to": "google-ads-campaign-structure"
+    },
+    {
+      "prompt": "optimise my google business profile",
+      "belongs_to": "none"
+    },
+    {
+      "prompt": "which keywords should a plumber bid on",
+      "belongs_to": "ppc-keyword-research"
+    }
+  ]
+}

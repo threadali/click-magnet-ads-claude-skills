@@ -1,6 +1,6 @@
 ---
 name: google-ads-audit
-description: Audit a Google Ads account setting by setting across conversion tracking, structure, keywords and search terms, bidding and budget, ads and assets, landing pages, Performance Max and Shopping, and account hygiene, then rank every fix by money at stake. Use when asked for a Google Ads audit, a PPC audit, an AdWords account review, why Google Ads is not working, why cost per click or cost per lead is high, what to fix first in a Google Ads account, or a second opinion on how a Google Ads account is set up.
+description: Audit a Google Ads account setting by setting across conversion tracking, structure, keywords and search terms, bidding and budget, ads and assets, landing pages, Performance Max and Shopping, and account hygiene, then rank every fix by money at stake. Use when asked for a Google Ads audit, a PPC audit, an AdWords account review, why Google Ads is not working, why cost per lead is high, what to fix first in a Google Ads account, or a second opinion on how a Google Ads account is set up.
 metadata:
   version: 1.0.0
 ---

@@ -1,6 +1,6 @@
 ---
 name: ads-weekly-check
-description: Run a short weekly check on a Google Ads or Meta Ads account that walks spend, traffic, conversions, creative, landing page and tracking in order and ends in exactly one call, which is hold, fix, test or check tracking first. Use when asked what changed in the ad account this week, why CPA or cost per lead went up, why ROAS dropped, why conversions fell, whether to pause a campaign, what to do with the budget, for a weekly PPC review, or for a daily check on a new launch.
+description: Run a short weekly check on a Google Ads or Meta Ads account that walks spend, traffic, conversions, creative, landing page and tracking in order and ends in exactly one call, which is hold, fix, test or check tracking first. Use when asked what changed in the ad account this week, why CPA or cost per lead went up, why ROAS dropped, why conversions fell, whether to pause a campaign, for a weekly PPC review, or for a daily check on a new launch.
 metadata:
   version: 1.0.0
 ---

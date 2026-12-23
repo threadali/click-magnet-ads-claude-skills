@@ -1,0 +1,24 @@
+{
+  "skill_name": "ppc-keyword-research",
+  "should_trigger": [
+    "do keyword research for a google ads campaign selling standing desks",
+    "which keywords should I bid on",
+    "group these keywords into ad groups",
+    "should we bid on our competitors' brand names",
+    "give me a starter negative keyword list for a law firm"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "find negative keywords from this search terms report",
+      "belongs_to": "search-terms-mining"
+    },
+    {
+      "prompt": "do keyword research for our blog",
+      "belongs_to": "none"
+    },
+    {
+      "prompt": "how many ad groups should a campaign have",
+      "belongs_to": "google-ads-campaign-structure"
+    }
+  ]
+}

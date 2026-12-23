@@ -1,0 +1,24 @@
+{
+  "skill_name": "ad-creative-testing",
+  "should_trigger": [
+    "which of these facebook ads is the winner",
+    "how long should I run an ad before turning it off",
+    "how many creatives should I test at once on meta",
+    "is this ad fatigued or is it just a bad week",
+    "how do I scale a winning ad"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "give me new ad concepts to test",
+      "belongs_to": "ad-creative-briefs"
+    },
+    {
+      "prompt": "how many ad sets should I have",
+      "belongs_to": "meta-ads-campaign-structure"
+    },
+    {
+      "prompt": "audit our facebook ads account",
+      "belongs_to": "meta-ads-audit"
+    }
+  ]
+}

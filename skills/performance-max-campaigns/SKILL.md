@@ -1,6 +1,6 @@
 ---
 name: performance-max-campaigns
-description: Set up, audit and fix Google Performance Max and Shopping campaigns, including whether the account is ready for them, asset groups, audience signals, brand handling, final URL expansion, product feed and Merchant Center problems, product titles and how to read the limited reporting. Use when asked about Performance Max or PMax setup, PMax against Search or Shopping, why PMax spends on brand, PMax asset groups, Google Shopping ads, Merchant Center disapprovals, product feed optimisation, product titles for Shopping, or why Shopping ads are not showing.
+description: Set up, audit and fix Google Performance Max and Shopping campaigns, including whether the account is ready for them, asset groups, audience signals, brand handling, final URL expansion, product feed and Merchant Center problems, product titles and how to read the limited reporting. Use when asked about Performance Max or PMax setup, PMax against Search or Shopping, why PMax spends on brand, PMax asset groups, Google Shopping ads, products disapproved in Merchant Center, product feed optimisation, product titles for Shopping, or why Shopping ads are not showing.
 metadata:
   version: 1.0.0
 ---

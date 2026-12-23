@@ -1,0 +1,24 @@
+{
+  "skill_name": "competitor-ad-research",
+  "should_trigger": [
+    "what ads are our competitors running on facebook",
+    "do a meta ad library teardown of these three brands",
+    "check the google ads transparency center for our rival",
+    "find winning ads in the supplement niche",
+    "is an ad spy tool worth paying for"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "should we bid on competitor brand keywords",
+      "belongs_to": "ppc-keyword-research"
+    },
+    {
+      "prompt": "write ad concepts for our product",
+      "belongs_to": "ad-creative-briefs"
+    },
+    {
+      "prompt": "compare our SEO rankings with our competitors",
+      "belongs_to": "none"
+    }
+  ]
+}

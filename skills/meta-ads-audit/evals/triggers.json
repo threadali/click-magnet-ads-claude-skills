@@ -1,0 +1,24 @@
+{
+  "skill_name": "meta-ads-audit",
+  "should_trigger": [
+    "audit our facebook ads account",
+    "why did our facebook ads stop working last month",
+    "our CPM and cost per purchase on instagram ads keep going up, review the account",
+    "all our ad sets say learning limited, what is wrong",
+    "review our meta ads manager setup and tell me what to fix first"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "how many ad sets should I run on a 3000 a month budget",
+      "belongs_to": "meta-ads-campaign-structure"
+    },
+    {
+      "prompt": "which of these 7 ads is the winner",
+      "belongs_to": "ad-creative-testing"
+    },
+    {
+      "prompt": "write facebook ad copy for our spring sale",
+      "belongs_to": "meta-ad-copy"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "skill_name": "responsive-search-ads",
+  "should_trigger": [
+    "write google ads headlines and descriptions for this ad group",
+    "write an RSA for the keyword emergency plumber",
+    "my headlines are too long, fix them to fit 30 characters",
+    "improve our ad strength, it says poor",
+    "rewrite these search ads, the click through rate is low"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "write facebook ad copy for our spring offer",
+      "belongs_to": "meta-ad-copy"
+    },
+    {
+      "prompt": "why was my google ad disapproved",
+      "belongs_to": "ad-policy-disapprovals"
+    },
+    {
+      "prompt": "write a video ad script",
+      "belongs_to": "ad-creative-briefs"
+    }
+  ]
+}

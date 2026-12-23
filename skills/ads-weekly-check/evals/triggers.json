@@ -1,0 +1,24 @@
+{
+  "skill_name": "ads-weekly-check",
+  "should_trigger": [
+    "what changed in our ad account this week",
+    "why did our cost per lead go up this week",
+    "ROAS dropped over the weekend, should I pause the campaign",
+    "do the weekly PPC review",
+    "conversions fell 30 percent since monday, what do I do"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "write the monthly report for the client",
+      "belongs_to": "ads-reporting"
+    },
+    {
+      "prompt": "are we on track to spend the monthly budget",
+      "belongs_to": "ads-budget-pacing"
+    },
+    {
+      "prompt": "do a full audit of the google ads account",
+      "belongs_to": "google-ads-audit"
+    }
+  ]
+}

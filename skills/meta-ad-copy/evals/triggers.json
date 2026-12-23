@@ -1,0 +1,24 @@
+{
+  "skill_name": "meta-ad-copy",
+  "should_trigger": [
+    "write facebook ad copy for our spring offer",
+    "give me 5 primary text variations for an instagram ad",
+    "write a hook for a facebook ad about our meal kit",
+    "rewrite this meta ad, nobody clicks it",
+    "write headlines for facebook ads for a dentist"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "write google search ad headlines",
+      "belongs_to": "responsive-search-ads"
+    },
+    {
+      "prompt": "meta rejected my ad for personal attributes, how do I appeal",
+      "belongs_to": "ad-policy-disapprovals"
+    },
+    {
+      "prompt": "write a creative brief for our video editor",
+      "belongs_to": "ad-creative-briefs"
+    }
+  ]
+}

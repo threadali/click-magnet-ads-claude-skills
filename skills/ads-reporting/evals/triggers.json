@@ -1,0 +1,24 @@
+{
+  "skill_name": "ads-reporting",
+  "should_trigger": [
+    "write the monthly PPC report for our client",
+    "turn these google ads and meta exports into a report the owner can read",
+    "which metrics should I put in an ads report",
+    "summarise last month's paid ads for my boss",
+    "create a facebook ads performance report for november"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "why did CPA jump this week",
+      "belongs_to": "ads-weekly-check"
+    },
+    {
+      "prompt": "forecast how many leads we will get from 5000 a month",
+      "belongs_to": "paid-media-plan"
+    },
+    {
+      "prompt": "are we overspending this month",
+      "belongs_to": "ads-budget-pacing"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "skill_name": "performance-max-campaigns",
+  "should_trigger": [
+    "should I use performance max or standard shopping",
+    "set up a pmax campaign for my store",
+    "why is pmax spending all its budget on brand searches",
+    "my products are disapproved in merchant center",
+    "optimise my product feed titles for google shopping"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "my google ads account was suspended, how do I appeal",
+      "belongs_to": "ad-policy-disapprovals"
+    },
+    {
+      "prompt": "set up youtube ads for our new video",
+      "belongs_to": "youtube-ads"
+    },
+    {
+      "prompt": "how do I structure search campaigns and ad groups",
+      "belongs_to": "google-ads-campaign-structure"
+    }
+  ]
+}
