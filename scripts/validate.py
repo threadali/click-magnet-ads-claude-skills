@@ -187,7 +187,7 @@ def check_private():
     except Exception:
         tracked = []
     for rel in tracked:
-        if rel == "STATUS.md" or rel.startswith(("OWNER-", "tmp/", ".env")) and rel != ".env.example":
+        if rel in ("STATUS.md", "GITHUB-APPLY.md") or rel.startswith(("OWNER-", "tmp/", ".env")) and rel != ".env.example":
             fail(f"{rel}: owner only or private file is tracked")
         path = ROOT / rel
         if path.suffix in (".png", ".jpg", ".gif") or not path.exists():
