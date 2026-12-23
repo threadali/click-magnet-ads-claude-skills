@@ -26,7 +26,7 @@ REPO_OF = {
     "ship-it-webdev": "claude-web-dev",
     "fast-lane-performance": "claude-page-speed",
     "locked-down-security": "claude-website-security",
-    "rankarrow": "claude-marketing-skills",
+    "360-marketing": "claude-marketing-skills",
 }
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -222,7 +222,7 @@ def check_private():
 
 
 SIBLINGS = [
-    "rankarrow", "page-one-seo", "answerable-aeo", "ship-it-webdev", "pixel-perfect-design",
+    "360-marketing", "page-one-seo", "answerable-aeo", "ship-it-webdev", "pixel-perfect-design",
     "scroll-stopper-video", "seo-agency-autopilot", "locked-down-security", "human-touch-copywriting",
     "inbox-ready-email", "converted-cro", "measured-analytics", "press-worthy-pr", "feed-worthy-social",
     "pipeline-full-sales", "fast-lane-performance",

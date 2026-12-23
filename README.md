@@ -36,10 +36,10 @@ In Claude Code run
 
 Then just ask. "Audit this Google Ads account", "Find the wasted spend in this search terms report" or "Write Facebook ad copy for our spring offer". Claude picks the right ads skill by itself.
 
-Already use the [Rank Arrow marketplace](https://github.com/threadali/claude-marketing-skills)? Then one line is enough.
+Already use the [360 Marketing marketplace](https://github.com/threadali/claude-marketing-skills)? Then one line is enough.
 
 ```
-/plugin install click-magnet-ads@rankarrow
+/plugin install click-magnet-ads@360-marketing
 ```
 
 Prefer plain files? Copy the skills and agents into your Claude folder instead. This works in macOS, Linux and Git Bash on Windows.
@@ -281,9 +281,9 @@ No. Every budget, bid, keyword, ad and tracking change is a draft for you to app
 
 Yes. Everything here is under the MIT licence. You only need your own Claude plan.
 
-## More Claude skills from Rank Arrow
+## More Claude skills like these
 
-All sets install the same way and work together. The hub that lists them all is [Rank Arrow · Claude Skills](https://github.com/threadali/claude-marketing-skills).
+All sets install the same way and work together. The hub that lists them all is [360 Marketing · Claude Skills](https://github.com/threadali/claude-marketing-skills).
 
 | Skill set | What it helps with |
 |---|---|
@@ -313,6 +313,6 @@ Ideas and fixes are welcome as issues or pull requests. Please follow the [Contr
 
 ## Credits
 
-Made by Ali Sheikh. [Rank Arrow](https://rankarrow.com) · [LinkedIn](https://www.linkedin.com/in/thread-ali/) · [YouTube](https://www.youtube.com/@AliSheikhSEO) · [Facebook](https://www.facebook.com/AliSheikhSEO/)
+Made by Ali Sheikh. [Website](https://rankarrow.com) · [LinkedIn](https://www.linkedin.com/in/thread-ali/) · [YouTube](https://www.youtube.com/@AliSheikhSEO) · [Facebook](https://www.facebook.com/AliSheikhSEO/)
 
 **License** [MIT](LICENSE)
