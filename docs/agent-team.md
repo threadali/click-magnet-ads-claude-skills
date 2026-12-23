@@ -4,11 +4,12 @@ A team of Claude Code agents that work like a real paid ads agency. You talk to 
 
 | Agent | Does | Skills it uses |
 |---|---|---|
-| `paid-media-lead` | Plans, sets the target cost, hands off, checks and reports back | ads-unit-economics, ads-reporting, and all others through the team |
-| `ads-auditor` | Scale or stop verdicts, account audits, the weekly check | ad-account-audit, google-ads-audit, meta-ads-audit, ads-weekly-check |
-| `google-ads-specialist` | Structure, keywords, search terms, Performance Max and Shopping, Local Services Ads | google-ads-campaign-structure, ppc-keyword-research, search-terms-mining, performance-max-campaigns, local-services-ads |
-| `meta-ads-specialist` | Structure, learning phase, creative tests, fatigue | meta-ads-campaign-structure, ad-creative-testing |
-| `ad-copywriter` | Search ads, Meta ad copy, landing page message match | responsive-search-ads, meta-ad-copy, ad-landing-page-check |
+| `paid-media-lead` | Plans, sets the target cost, picks the channels, watches the budget, hands off, checks and reports back | ads-unit-economics, paid-media-plan, ads-budget-pacing, ads-reporting, and all others through the team |
+| `ads-auditor` | Scale or stop verdicts, account audits, the weekly check, the check before a launch | ad-account-audit, google-ads-audit, meta-ads-audit, ads-weekly-check, campaign-launch-check |
+| `google-ads-specialist` | Structure, keywords, search terms, Quality Score, Performance Max and Shopping, Local Services Ads, YouTube and Demand Gen, Microsoft Ads | google-ads-campaign-structure, ppc-keyword-research, search-terms-mining, quality-score-improvement, performance-max-campaigns, local-services-ads, youtube-ads, microsoft-ads |
+| `meta-ads-specialist` | Meta structure, learning phase, creative tests, fatigue, retargeting lists, TikTok Ads | meta-ads-campaign-structure, ad-creative-testing, retargeting-audiences, tiktok-ads |
+| `b2b-ads-specialist` | LinkedIn Ads, B2B lead generation and long sales cycles | linkedin-ads, retargeting-audiences, ads-unit-economics |
+| `ad-copywriter` | Search ads, Meta ad copy, landing page message match, disapproved or rejected ads | responsive-search-ads, meta-ad-copy, ad-landing-page-check, ad-policy-disapprovals |
 | `creative-director` | Concepts, briefs, scripts, competitor ad research | ad-creative-briefs, competitor-ad-research |
 | `tracking-specialist` | Conversion setup and proof, numbers that do not match | conversion-tracking-setup, conversion-tracking-audit |
 
