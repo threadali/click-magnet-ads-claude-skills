@@ -33,11 +33,20 @@ def number(cell):
         return 0.0
 
 
+def encoding_of(path):
+    """Ad platforms export some files as UTF-16, so check the first two bytes."""
+    with open(path, "rb") as handle:
+        return "utf-16" if handle.read(2) in (b"\xff\xfe", b"\xfe\xff") else "utf-8-sig"
+
+
 def read_file(path):
     names = {"campaign": ("campaign", "name"), "budget": ("monthly budget", "budget"),
              "spent": ("spend to date", "spent", "cost", "spend"), "daily": ("daily budget", "current daily budget")}
-    with open(path, encoding="utf-8-sig", newline="") as handle:
-        rows = list(csv.reader(handle))
+    with open(path, encoding=encoding_of(path), newline="") as handle:
+        sample = handle.read(4096)
+        handle.seek(0)
+        delimiter = "\t" if sample.count("\t") > sample.count(",") else ","
+        rows = list(csv.reader(handle, delimiter=delimiter))
     header = [c.strip().lower() for c in rows[0]]
     index = {key: header.index(n) for key, options in names.items() for n in options if n in header}
     for needed in ("campaign", "budget", "spent"):

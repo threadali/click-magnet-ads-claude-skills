@@ -53,9 +53,18 @@ def find_columns(header):
     return index
 
 
+def encoding_of(path):
+    """Ad platforms export some files as UTF-16, so check the first two bytes."""
+    with open(path, "rb") as handle:
+        return "utf-16" if handle.read(2) in (b"\xff\xfe", b"\xfe\xff") else "utf-8-sig"
+
+
 def load(path):
-    with open(path, encoding="utf-8-sig", newline="") as handle:
-        rows = list(csv.reader(handle))
+    with open(path, encoding=encoding_of(path), newline="") as handle:
+        sample = handle.read(4096)
+        handle.seek(0)
+        delimiter = "\t" if sample.count("\t") > sample.count(",") else ","
+        rows = list(csv.reader(handle, delimiter=delimiter))
     for at, row in enumerate(rows):
         index = find_columns(row)
         if "ad" in index and "spend" in index:

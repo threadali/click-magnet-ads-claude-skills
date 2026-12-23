@@ -31,10 +31,16 @@ def shown_length(text):
     return len(re.sub(r"\{[A-Za-z]+:([^}]*)\}", r"\1", text))
 
 
+def encoding_of(path):
+    """Ad platforms export some files as UTF-16, so check the first two bytes."""
+    with open(path, "rb") as handle:
+        return "utf-16" if handle.read(2) in (b"\xff\xfe", b"\xfe\xff") else "utf-8-sig"
+
+
 def parse(path):
     items = {key: [] for key in LIMITS}
     section = None
-    with open(path, encoding="utf-8-sig") as handle:
+    with open(path, encoding=encoding_of(path)) as handle:
         for raw in handle:
             line = raw.strip()
             if not line or line.startswith("#"):
