@@ -6,7 +6,7 @@ This is the output of the `search-terms-mining` script on the sample export that
 python skills/search-terms-mining/scripts/mine_search_terms.py skills/search-terms-mining/assets/sample-search-terms.csv --target-cpa 50 --total-clicks 1840
 ```
 
-Everything below this line is printed by the script, unedited.
+The tables below are printed by the script, unedited. The last section, What Claude does with it, is written by the skill from those tables.
 
 ## Search terms summary
 
