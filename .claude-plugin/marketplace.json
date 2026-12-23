@@ -1,0 +1,26 @@
+{
+  "name": "click-magnet-ads",
+  "owner": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "metadata": {
+    "description": "Claude ads skills and agents by Rank Arrow"
+  },
+  "plugins": [
+    {
+      "name": "click-magnet-ads",
+      "source": "./",
+      "description": "Run ads people click with Claude ads skills and agents for Google Ads and Meta Ads audits, campaign structure, ad copy, creative, tracking and reporting.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Ali Sheikh",
+        "url": "https://rankarrow.com"
+      },
+      "homepage": "https://github.com/threadali/click-magnet-ads-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["google ads", "meta ads", "facebook ads", "instagram ads", "ppc", "paid ads", "paid media", "google ads audit", "meta ads audit", "ppc audit", "performance max", "google shopping", "responsive search ads", "ad copy", "ad creative", "negative keywords", "search terms", "conversion tracking", "roas", "local services ads"]
+    }
+  ]
+}
