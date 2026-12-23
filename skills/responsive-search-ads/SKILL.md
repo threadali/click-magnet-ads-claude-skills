@@ -34,11 +34,39 @@ Google mixes the headlines and descriptions you give it and shows up to three he
    python scripts/check_rsa.py draft.txt --keyword "standing desk"
    ```
 
-   If the script cannot run, count the characters of every line with code and show the counts.
+   Paths are relative to this skill's folder. If `python` is not found, use `python3`. If the script cannot run, count the characters of every line with code and show the counts.
 8. **Show the result for approval** with the character count next to every line.
 
 ## Output format
 A table of headlines with number, text, character count, job and pin. A table of descriptions with counts. Paths. Sitelinks, callouts and snippets. The script result. A short note on which claims need the business to confirm they are true.
+
+## Worked example
+A first draft for a made up desk shop was saved and checked. This is the result section the script printed, unedited.
+
+```
+FAILED with 6 problem(s)
+ - headline 1 is 10 over the 30 character limit
+ - headline 4 repeats headline 2
+ - description 1 is 15 over the 90 character limit
+ - path 1 is 7 over the 15 character limit
+ - headline 3 has an exclamation mark, which Google does not allow in headlines
+ - description 1 has more than one exclamation mark
+
+4 thing(s) to look at
+ - 4 of 15 headlines used. Empty slots give Google less to test
+ - 2 of 4 descriptions used. Empty slots give Google less to test
+ - headline 3 has a word in capitals, which can be disapproved
+ - 3 of 4 headlines contain 'standing desk'. Leave room for benefits, proof and offers
+```
+
+Each marked line was rewritten whole, not trimmed. "Electric Standing Desks For Home Offices" at 40 characters became "Electric Standing Desks" at 23, and the home office idea moved to its own headline. The finished set of 15 headlines, 4 descriptions and 2 paths is in `assets/sample-rsa.txt`, and the script reports "OK, no limit is broken" on it.
+
+## Check before you send
+- The script ran on the final draft and reported no broken limit.
+- The character count sits next to every line shown.
+- The headlines cover at least four of the six jobs in the mix table.
+- Every number, rating, price and guarantee is traced to the business or the landing page, or listed for the business to confirm.
+- Any pin has a stated reason.
 
 ## Rules that matter
 - No line goes out over its limit. A line that is one character over is rewritten, not trimmed mid word.
