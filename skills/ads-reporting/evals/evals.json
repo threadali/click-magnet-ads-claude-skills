@@ -1,0 +1,19 @@
+{
+  "skill_name": "ads-reporting",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the November ads report for our client, a furniture shop. Google Ads reports 140 purchases and 61,000 revenue on 9,800 spend. Meta reports 95 purchases and 38,000 revenue on 6,200 spend. Shopify shows 410 orders and 171,000 revenue for the month in total. Target was a blended return of 8 on ad spend. I have no data for October.",
+      "expected_output": "Leads with the result against target from Shopify totals, shows Google and Meta in separate rows with attribution notes and no summed platform total, marks October as missing, explains in plain words and ends with next steps and decisions.",
+      "assertions": [
+        "Opens with whether the target was met, using total revenue over total ad spend of about 10.7",
+        "Shows Google and Meta in separate rows and does not present 235 purchases as ad driven sales",
+        "Marks the October comparison as missing instead of estimating it",
+        "Notes each platform's attribution setting or that it is unknown",
+        "Uses plain words and ends with next steps and decisions needed with a recommended answer",
+        "Makes no promise about future results"
+      ],
+      "files": []
+    }
+  ]
+}

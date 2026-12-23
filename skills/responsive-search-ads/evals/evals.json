@@ -1,0 +1,19 @@
+{
+  "skill_name": "responsive-search-ads",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a responsive search ad for the ad group 'electric standing desks'. Landing page facts are price from 349, free delivery in 3 days, 10 year frame warranty, rated 4.8 by 2,100 buyers, 30 day home trial.",
+      "expected_output": "Writes up to 15 headlines of 30 characters or fewer and 4 descriptions of 90 or fewer covering different jobs, with paths, counts shown for every line, only the given facts used, and a length check run or counted with code.",
+      "assertions": [
+        "Every headline is 30 characters or fewer and every description is 90 characters or fewer",
+        "Shows a character count next to each line",
+        "Headlines cover different jobs such as keyword match, benefit, proof, offer and action instead of repeating one idea",
+        "Uses only the supplied facts and invents no rating, price or guarantee",
+        "No headline contains an exclamation mark",
+        "Runs the check script or counts characters with code, and presents the ad as a draft"
+      ],
+      "files": []
+    }
+  ]
+}

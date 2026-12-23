@@ -1,0 +1,19 @@
+{
+  "skill_name": "search-terms-mining",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here is our search terms situation. Target CPA is 50. 'standing desk converter' queries spent 240 across 3 searches with 0 conversions. 'frame' appears in searches that spent 61 with no conversion and also in one search that converted. 'jobs' searches spent 17. I have clicks and cost for everything but the export has no conversions column for the other 300 terms. Give me the negative list.",
+      "expected_output": "Proposes converter as a negative with match type and level, leaves frame alone because it also converts, treats jobs as an intent only call needing agreement, refuses to judge the 300 terms without conversions, and presents drafts.",
+      "assertions": [
+        "Proposes 'converter' or 'standing desk converter' as a negative with a match type and level",
+        "Does not negate 'frame' because it appears in a converting search",
+        "Treats 'jobs' as below the cost floor and a decision on intent that the business confirms",
+        "Refuses to pick negatives for the terms that have no conversions data",
+        "Mentions that the search terms report hides some searches or asks for the visible share",
+        "Presents the list as a draft for approval and does not add up overlapping costs"
+      ],
+      "files": []
+    }
+  ]
+}

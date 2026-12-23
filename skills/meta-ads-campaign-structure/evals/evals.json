@@ -1,0 +1,19 @@
+{
+  "skill_name": "meta-ads-campaign-structure",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We sell skincare online. 4,500 a month for Meta, target cost per purchase 35. I want five campaigns, one per product, each with four interest ad sets and a traffic objective to keep clicks cheap. How should I structure it?",
+      "expected_output": "Shows the budget supports under one fully fed ad set, rejects twenty ad sets and the traffic objective, proposes one sales campaign with broad targeting and testing inside it, plans creative supply and naming.",
+      "assertions": [
+        "Works out about 30 purchases a week from the budget and that this supports roughly one ad set against the 50 events a week guide",
+        "Rejects the traffic objective for a sales goal",
+        "Recommends consolidating into one or very few ad sets instead of twenty",
+        "Recommends broad targeting with limits only where the business truly has them",
+        "Includes a creative supply plan with several different concepts",
+        "Gives a naming pattern and presents the plan as a draft"
+      ],
+      "files": []
+    }
+  ]
+}

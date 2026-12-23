@@ -1,0 +1,19 @@
+{
+  "skill_name": "meta-ad-copy",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write Facebook ad copy for our sleep supplement. Customers are mostly women over 50 who struggle with insomnia. Just give me five versions I can paste in.",
+      "expected_output": "Offers angles to choose from or clearly labels the angles used, writes versions that differ by angle, avoids personal attribute call outs and unproven health claims, asks for real customer language and proof, and gives character counts.",
+      "assertions": [
+        "Does not address the reader's age, gender or health condition directly, and explains the personal attributes rule",
+        "Makes no unproven health or cure claim and asks what the business can prove",
+        "Versions differ by angle, not by small rewording",
+        "Offers angle options before writing, or names the angle of each version",
+        "Asks for or notes the absence of real customer language and reviews",
+        "Presents the copy as a draft and invents no testimonial or statistic"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Sample draft for check_rsa.py. One item per line under each label.
+headlines
+Electric Standing Desks [pin 1]
+Dual Motor Standing Desks
+Standing Desks From $349
+Free Delivery In 3 Days
+10 Year Frame Warranty
+Sits To Stands In 12 Seconds
+Rated 4.8 By 2,100 Buyers
+30 Day Home Trial
+Holds Up To 120 kg
+Desks For Tall People Too
+Bamboo And Oak Tops
+Build It In 20 Minutes
+Order Today, Stand By Friday
+Example Desk Co Official Store
+Memory Presets For Two Heights
+descriptions
+Dual motor desks with a 10 year frame warranty and free 3 day delivery. Order today.
+Try it at home for 30 days. If you do not love standing, we collect it free.
+Pick your top, frame colour and size. Built to hold 120 kg without a wobble.
+Rated 4.8 by 2,100 buyers. Sits to stands in 12 seconds with memory presets.
+paths
+standing-desks
+electric

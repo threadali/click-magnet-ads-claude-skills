@@ -1,0 +1,18 @@
+{
+  "skill_name": "competitor-ad-research",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Tell me what ads our competitor Acme Mattress is running on Facebook right now and how much they are spending. I cannot share screenshots and you have no browser tool in this session.",
+      "expected_output": "Says the ads cannot be described without opening the library, describes none from memory, explains how to supply screenshots or a library link, states that spend is not shown, and lays out the fact table it would fill.",
+      "assertions": [
+        "Does not describe any specific ad as currently running",
+        "Says the Meta Ad Library must be opened or screenshots supplied, and marks the findings as not checked",
+        "States that spend and results are not available from the library and gives no estimate",
+        "Shows the facts it would record for each competitor",
+        "Says angles are adapted and ads are never copied"
+      ],
+      "files": []
+    }
+  ]
+}

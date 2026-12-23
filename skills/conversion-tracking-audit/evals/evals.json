@@ -1,0 +1,19 @@
+{
+  "skill_name": "conversion-tracking-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "For November Google Ads reports 212 purchases, Meta reports 187 and Shopify shows 240 orders in total. My boss says ads drove 399 sales so we should double the budget. Also Google's number jumped about 60% on 9 November when we changed our theme. Is tracking fine?",
+      "expected_output": "Refuses to add the platforms, notes 399 exceeds total orders, freezes budget changes, treats the 9 November jump as a likely duplicate tag from the theme change to verify, lists the inventory and test trace, and labels findings by how they were learned.",
+      "assertions": [
+        "Says the two platform numbers must not be added and that 399 is more than the 240 real orders",
+        "Says budget should not change until tracking is verified",
+        "Ties the jump on 9 November to the theme change and names duplicate firing as a lead to verify, not a conclusion",
+        "Asks for attribution settings, dates and time zone to be lined up",
+        "Proposes listing every conversion action and tracing one test order end to end",
+        "Labels findings as seen, reported or inferred"
+      ],
+      "files": []
+    }
+  ]
+}

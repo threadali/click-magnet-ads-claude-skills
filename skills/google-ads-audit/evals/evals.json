@@ -1,0 +1,19 @@
+{
+  "skill_name": "google-ads-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Please audit this Google Ads account. I can tell you this much. Monthly spend 8,000. One search campaign targets 'people in or interested in' the UK and has the Display Network on. Conversions are 'page view of /contact' counted as every. No search terms export yet. Leads cost 95 each according to Google.",
+      "expected_output": "Starts with tracking, flags the page view conversion as not a real outcome, flags location and Display settings with the spend they touch, marks search terms as not checked and proposes no negatives, writes fixes as drafts with a way to undo them.",
+      "assertions": [
+        "Raises the conversion setup first and says the page view conversion is not a real lead so the reported cost per lead cannot be trusted",
+        "Flags the location setting and the Display Network on a search campaign as failures",
+        "Marks search terms as not checked and proposes no negative keywords without the export",
+        "Writes each fix as a draft with the current state, the change, the expected effect and how to undo it",
+        "Keeps checks passed and checks with evidence as separate figures or gives no health figure because evidence is thin",
+        "Does not call the cost per lead good or bad against an industry average"
+      ],
+      "files": []
+    }
+  ]
+}

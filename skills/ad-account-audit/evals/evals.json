@@ -1,0 +1,19 @@
+{
+  "skill_name": "ad-account-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our Google Ads account shows a ROAS of 6.2 over the last 30 days and the owner wants to double the budget from next week. I only have the campaign export. We have no CRM export and I do not know the attribution setting. Should we scale?",
+      "expected_output": "Writes the frame with missing items named, refuses to treat platform ROAS as truth, marks the unverifiable critical checks as Not checked, gives the verdict Not decided and names the exports that would settle it, and changes nothing.",
+      "assertions": [
+        "Lists the frame first and names the attribution setting and the business's own order or lead records as missing",
+        "States that platform ROAS is evidence and not the truth set",
+        "Marks checks without evidence as Not checked and never as Fail",
+        "Gives exactly one verdict and it is Not decided, not Scale",
+        "Names the exact export or record that would settle the open critical checks",
+        "Does not recommend raising the budget and does not give a score out of 100"
+      ],
+      "files": []
+    }
+  ]
+}

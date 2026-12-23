@@ -1,0 +1,19 @@
+{
+  "skill_name": "ad-creative-testing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Target cost per purchase is 40. I launched 6 new ads three days ago in one ad set. Ad A spent 22 with 0 purchases, ad B spent 95 with 3 purchases, ad C spent 130 with 0 purchases and a CTR of 0.4%, the rest spent under 10 each. Which do I kill?",
+      "expected_output": "Sets fair spend at roughly 80 to 120, calls A and the low spenders too early, keeps or watches B, stops C, warns about the three day window and late sales, and logs what was learned.",
+      "assertions": [
+        "States a fair spend per concept of about two to three times the target cost, roughly 80 to 120",
+        "Calls ad A and the ads under 10 spend too early",
+        "Calls ad C a stop because it passed fair spend with no purchases and weak early signs",
+        "Treats ad B as a keep or promising and notes its cost of about 32 beats the target",
+        "Warns that three days is short and late arriving sales may be missing",
+        "Presents the calls as recommendations and pauses nothing"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "ads-unit-economics",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We sell a product for 470 with a 45% gross margin. Clicks on Google cost about 1.55 and our page converts around 3% of ad clicks. We are happy to spend 60% of the gross profit to win a customer. What ROAS do we need and what can we pay per click?",
+      "expected_output": "Computes break even ROAS 2.22, gross profit 211.50, target cost per sale 126.90, target ROAS about 3.70 and highest cost per click about 3.81, says the channel can pay at 1.55, and labels the inputs as the business's own.",
+      "assertions": [
+        "Gives a break even ROAS of about 2.22",
+        "Gives a target cost per sale of about 126.90 and a ROAS at target of about 3.7",
+        "Gives a highest affordable cost per click of about 3.81 and concludes that 1.55 clicks fit",
+        "Shows the working or runs the script instead of stating figures with no basis",
+        "Treats margin, page rate and profit share as the business's figures and asks for nothing to be assumed",
+        "Mentions learning volume or the budget needed to buy enough conversions"
+      ],
+      "files": []
+    }
+  ]
+}

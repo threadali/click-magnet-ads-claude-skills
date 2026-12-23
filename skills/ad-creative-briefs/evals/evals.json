@@ -1,0 +1,19 @@
+{
+  "skill_name": "ad-creative-briefs",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We need new Meta ad creative for a meal kit service. We can shoot on a phone and have about 400 reviews. Past ads were all discount offers and they have stopped working. Give me briefs.",
+      "expected_output": "Reads what was tried, offers six to ten concept options built from buyer, angle, proof and format that move away from discount offers, lets the person pick, and shows the brief fields with a scripted first three seconds for video.",
+      "assertions": [
+        "Notes that the offer angle is exhausted and proposes other angles",
+        "Offers several one line concept options and asks the person to pick before writing every full brief, or clearly marks which it assumed were chosen",
+        "Concepts differ in at least two of buyer, angle, proof and format",
+        "Video briefs script the opening seconds and specify vertical format and captions",
+        "Uses real reviews as proof and invents no testimonial",
+        "Fits the production to a phone shoot"
+      ],
+      "files": []
+    }
+  ]
+}

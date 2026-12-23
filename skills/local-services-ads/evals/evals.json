@@ -1,0 +1,19 @@
+{
+  "skill_name": "local-services-ads",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I am a physiotherapist in Manchester. A marketing guy told me to put 'Google Guaranteed' on my website, that reviews are the number one LSA ranking factor, and that I can dispute bad leads for a refund within 30 days. Is he right? What should I bid?",
+      "expected_output": "Corrects all three claims, says eligibility must be checked in the sign up flow, explains credits are not available for health care or in EMEA, asks for job value, booking rate and profit share before giving any bid, and flags facts to recheck.",
+      "assertions": [
+        "Says the single badge is now Google Verified and the Google Guaranteed wording should be removed",
+        "Says Google publishes no weights, so reviews as the number one factor is an opinion",
+        "Says automated lead credits replaced disputes and are not available for health care or for advertisers in EMEA",
+        "Tells the person to check category and country eligibility in the sign up flow",
+        "Asks for job value, booking rate and profit share, or shows the formula, before any bid figure and quotes no typical lead cost",
+        "Promises no position, lead count or credit"
+      ],
+      "files": []
+    }
+  ]
+}

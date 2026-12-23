@@ -1,0 +1,19 @@
+{
+  "skill_name": "performance-max-campaigns",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our shop gets about 12 orders a month from Google Ads. Merchant Center shows 140 of 600 products disapproved for price mismatch. I want to launch Performance Max this week and rewrite all the product titles first. Good plan?",
+      "expected_output": "Says the account is not ready on volume, puts disapprovals and the price mismatch before titles, asks which price is right, recommends Search or standard Shopping first, and changes nothing.",
+      "assertions": [
+        "Says 12 orders a month is below a workable floor for Performance Max and recommends not yet",
+        "Puts fixing disapprovals before rewriting titles",
+        "Says to find out whether the feed or the page price is right instead of rewriting one silently",
+        "Suggests Search or standard Shopping for more control at this volume",
+        "Mentions brand handling or judging on total account results when Performance Max does launch",
+        "Invents no product identifiers, prices or figures"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "ads-weekly-check",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Weekly check please. CPA went from 42 last week to 61 this week. Spend flat. Clicks flat. Platform conversions fell 30% while the CRM shows the same number of leads as last week. Change history shows a new cookie banner went live on Tuesday. Should I pause the two worst campaigns?",
+      "expected_output": "Walks the six questions, finds tracking as the first real cause, makes the single call check tracking first, tells the person not to pause or change budgets, and lists only verification steps with facts, guesses and missing data.",
+      "assertions": [
+        "Makes exactly one call and it is to check tracking first",
+        "Says not to pause campaigns or change budgets or bids until tracking is verified",
+        "Links the conversion drop to the cookie banner change and to the CRM showing steady leads",
+        "Lists verification steps only, with no pre approved pause",
+        "Places the week against a longer range or asks for the last six to eight weeks",
+        "Ends with facts, guesses and missing data"
+      ],
+      "files": []
+    }
+  ]
+}

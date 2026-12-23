@@ -1,0 +1,19 @@
+{
+  "skill_name": "conversion-tracking-setup",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We are a dental clinic on WordPress with a contact form plugin, a third party booking widget on another domain and a phone number. We are about to start Google Ads and Meta ads. Set up conversion tracking. My developer suggests firing the conversion when someone clicks the Submit button.",
+      "expected_output": "Maps form, booking and call moments, rejects the button click trigger in favour of success events, plans Google and Meta sides with one count per outcome, handles the cross domain widget, respects health data limits, and requires a real test.",
+      "assertions": [
+        "Rejects firing on the button click and requires a success event or thank you page",
+        "Maps the three conversion moments of form, booking widget and phone call with how each is detected",
+        "Addresses the booking widget on another domain through its integration or a webhook",
+        "Covers enhanced conversions or consent on the Google side and the Pixel plus Conversions API with a shared event ID on the Meta side",
+        "Says sensitive health details must not be sent as event data",
+        "Requires a real test conversion seen in the platform before calling it done, and changes nothing without approval"
+      ],
+      "files": []
+    }
+  ]
+}

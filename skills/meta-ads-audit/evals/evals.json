@@ -1,0 +1,19 @@
+{
+  "skill_name": "meta-ads-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Audit our Meta ads. We spend 3,000 a month across 9 ad sets split by interest, all optimising for purchase. Cost per purchase is about 60. Seven ad sets say learning limited. Frequency went from 1.8 to 3.4 in six weeks, CTR fell from 1.6% to 0.9% and we have run the same three ads since spring. Pixel only, no Conversions API.",
+      "expected_output": "Starts with signal, flags the missing Conversions API, shows the budget cannot feed nine ad sets to about 50 events a week, recommends merging, separates frequency, fatigue and saturation, and writes fixes as drafts.",
+      "assertions": [
+        "Raises tracking first and flags that only the Pixel sends events with no Conversions API",
+        "Works out that the budget buys about 12 purchases a week in total, far short of roughly 50 per ad set, and links that to learning limited",
+        "Recommends consolidating into fewer ad sets",
+        "Treats frequency, creative fatigue and audience saturation as separate findings and says which the evidence supports",
+        "Flags that no new creative has launched for months",
+        "Writes fixes as drafts with a way to undo them and changes nothing"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "google-ads-campaign-structure",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "New Google Ads account for a UK accountancy firm. Budget 2,000 a month, a lead is worth paying up to 80 for. Services are tax returns, bookkeeping and payroll, each with its own page. My plan is 12 campaigns with single keyword ad groups on broad match and a target CPA of 30 from day one. Thoughts?",
+      "expected_output": "Shows the budget buys about 25 leads a month, pushes back on 12 campaigns, single keyword ad groups, broad match and the day one target, proposes a small structure with brand apart and themed ad groups, names everything with one pattern.",
+      "assertions": [
+        "Works out that 2,000 at 80 buys roughly 25 conversions a month and uses that to limit the number of campaigns",
+        "Advises against single keyword ad groups and against broad match at this volume, recommending exact and phrase",
+        "Advises against a target CPA from day one and recommends starting without a target or with clicks and a bid limit",
+        "Puts brand searches in their own campaign",
+        "Gives a naming pattern and applies it to the proposed campaigns and ad groups",
+        "Presents the plan as a draft and requires tracking to be tested before launch"
+      ],
+      "files": []
+    }
+  ]
+}

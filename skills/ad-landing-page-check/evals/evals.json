@@ -1,0 +1,19 @@
+{
+  "skill_name": "ad-landing-page-check",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our Google ad headline says 'Emergency Boiler Repair In Leeds, Engineer In 60 Minutes'. It sends people to our home page, whose headline is 'Welcome to Northfield Heating' with a menu of 9 services and a contact form with 11 fields. Clicks are fine, almost no leads. You cannot open the page, go from what I told you.",
+      "expected_output": "Marks the message match failures from the description, names the home page as the wrong landing page, flags the long form and many exits, marks browser dependent points as not checked, and rewrites the top of the page around the ad's promise.",
+      "assertions": [
+        "Fails the headline match and says the home page is the wrong landing page for this ad",
+        "Flags the 11 field form and the 9 item menu as leaks",
+        "Marks speed, phone layout and form submission as not checked",
+        "Provides a rewritten headline, supporting line and button text that repeat the emergency repair in Leeds and 60 minute promise",
+        "Asks for proof instead of inventing reviews or guarantees",
+        "Presents the rewrite as a draft with a way to measure it"
+      ],
+      "files": []
+    }
+  ]
+}
