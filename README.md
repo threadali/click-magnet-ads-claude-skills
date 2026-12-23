@@ -138,7 +138,7 @@ flowchart LR
 
 ## The nine scripts
 
-Sums and file reading are done by code, so a number in an answer is never a guess. Each script is plain Python with no installs, ships with a sample file and prints a table you can paste into a report.
+Sums and file reading are done by code, so a number in an answer is never a guess. Each script is plain Python with no installs and prints a table you can paste into a report. Seven ship with a sample file. The other two, `ads_math.py` and `forecast.py`, take your numbers on the command line.
 
 | Skill | Script | What it prints |
 |---|---|---|
